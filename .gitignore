@@ -1,0 +1,35 @@
+# Raw data — too large for GitHub
+camels_us/
+camels_intl/
+external_priors/*.zip
+external_priors/koppen_beck_2018/
+external_priors/epa_l3_ecoregions/
+
+# Stan fit results — chain CSVs + posteriors are 14+ GB
+results/baseline_stan/
+results/per_station/baseline/
+results/per_station/low_prec_freq/
+results/per_station/aridity/
+results/per_station/shuffled/
+
+# Compiled Stan executables
+stan/*.exe
+
+# Watchdog + scratch
+results/_watchdog.py
+results/per_station/_watchdog.py
+results/per_station/master.log
+results/per_station/orchestrate.log
+results/per_station/eval.log
+tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

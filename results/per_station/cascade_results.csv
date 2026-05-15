@@ -1,0 +1,3 @@
+check,primary_delta,null_delta,pass,comment,null_lo,null_hi
+A_permutation_null_loro,15.729711546886408,14.539068699350242,True,PRIMARY LORO Δ should exceed NULL by margin (1 nat),,
+safeguard_2_null_ci_contains_zero,,,False,NULL spec Δ CI should contain 0 (no regularization artifact),14.106848621497146,14.991548084072402

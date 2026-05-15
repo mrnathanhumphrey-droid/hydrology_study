@@ -1,0 +1,26 @@
+[
+  {
+    "spec": "low_prec_freq",
+    "n_draws": 8000,
+    "n_test": 3324,
+    "elpd": -2744.17,
+    "elpd_se": 59.72,
+    "lppd_per_obs_mean": -0.826
+  },
+  {
+    "spec": "aridity",
+    "n_draws": 8000,
+    "n_test": 3324,
+    "elpd": -2825.51,
+    "elpd_se": 58.93,
+    "lppd_per_obs_mean": -0.85
+  },
+  {
+    "spec": "shuffled",
+    "n_draws": 8000,
+    "n_test": 3324,
+    "elpd": -2941.04,
+    "elpd_se": 58.0,
+    "lppd_per_obs_mean": -0.885
+  }
+]
